@@ -2,7 +2,7 @@
 
 **Aetherforge: Chronicles of Oakhaven** is a 100% procedural 2D Action RPG built with pure **HTML5 Canvas** and **Vanilla JavaScript**. Every single visual asset—characters, animations, buildings, weather particles, biomes—and all sound effects and background music are generated entirely through code with **zero external image or audio files**.
 
-### 🌐 [▶ PLAY LIVE DEMO IN BROWSER](https://github.io)
+### 🌐 [▶ PLAY LIVE DEMO IN BROWSER](https://sukimori.github.io/Aetherforge-Project/)
 
 ---
 
@@ -69,6 +69,6 @@ No build tools, bundlers, or servers required:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Sukimori/Aetherforge-Project.git
    ```
 2. Open `index.html` directly in any modern web browser (Chrome, Firefox, Edge, or Brave).
