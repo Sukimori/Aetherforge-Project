@@ -2,6 +2,8 @@
 
 **Aetherforge: Chronicles of Oakhaven** is a 100% procedural 2D Action RPG built with pure **HTML5 Canvas** and **Vanilla JavaScript**. Every single visual asset—characters, animations, buildings, weather particles, biomes—and all sound effects and background music are generated entirely through code with **zero external image or audio files**.
 
+### 🌐 [▶ PLAY LIVE DEMO IN BROWSER](https://github.io)
+
 ---
 
 ## ✨ Key Features
@@ -14,7 +16,7 @@
   - **Shadow Rift Dungeon (East):** Multi-wave combat arena culminating in a **Rift General Boss** every 3 waves.
 - **6 Playable Character Skins (`[Tab]`):** Switch on the fly between *Royal Knight*, *Shadow Assassin*, *Solar Paladin*, *Crimson Berserker*, *Frost Mage*, and *Emerald Ranger*, each with unique colors and combat stats.
 - **Dynamic 24-Hour Day/Night Cycle:** Real-time clock transitioning from bright morning to sunset and dark night with ambient bird/cricket audio.
-- **Quests, Potions & Upgrades:** Complete side quests for townsfolk, buy supplies at the market, brew/drink Health & Mana potions, and upgrade weapons at Blacksmith Garrick's Forge.
+- **Quests, Potions & Upgrades:** Complete side quests for townsfolk, buy supplies at the market, drink Health & Mana potions, and upgrade weapons at Blacksmith Garrick's Forge.
 
 ---
 
@@ -70,9 +72,3 @@ No build tools, bundlers, or servers required:
    git clone https://github.com
    ```
 2. Open `index.html` directly in any modern web browser (Chrome, Firefox, Edge, or Brave).
-
----
-
-## 🌐 Live Demo (GitHub Pages)
-
-Once pushed to GitHub, you can enable **GitHub Pages** (`Settings` → `Pages` → `Branch: main` → `/root`) to make the game playable directly in any browser via link!
